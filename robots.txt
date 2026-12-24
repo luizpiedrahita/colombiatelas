@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://colombiatelas.co/sitemap.xml
