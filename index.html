@@ -57,13 +57,19 @@ footer{background:var(--deep);color:#dfe3ff;padding:34px 0}
 .fb{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.fb>div{display:flex;align-items:center;gap:14px;font-size:14px}
 .fb>div img{background:#fff;border-radius:8px;padding:3px}.seal{background:#fff;border-radius:14px;padding:8px 14px}.seal img{height:44px;width:auto}
 .waf{position:fixed;right:18px;bottom:18px;z-index:60;background:#1f9d55;color:#fff;text-decoration:none;font-weight:700;padding:13px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
-@media(max-width:960px){.top nav{display:none}.lang{margin-left:auto}}
+.hq{flex:none;background:var(--gold);color:var(--deep);text-decoration:none;font-weight:800;font-size:13px;border-radius:999px;padding:9px 14px;line-height:1;white-space:nowrap}
+.cot{background:linear-gradient(160deg,var(--deep),var(--blue));color:#fff}.cot .sub{color:#dfe3ff}
+.qf{display:grid;gap:14px;background:#fff;color:var(--ink);border-radius:20px;padding:24px}
+.qf label{display:grid;gap:6px;font-weight:700;font-size:14px}
+.qf select,.qf input{font:inherit;font-weight:500;padding:12px;border:1px solid #c9cfea;border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.qf button{border:0;cursor:pointer;font-family:inherit}
+@media(max-width:960px){.top nav{display:none}.hq{margin-left:auto}}
 @media(max-width:860px){.g2{grid-template-columns:1fr;gap:28px}.hero{padding-top:46px}.fach{margin-bottom:-40px}.fach .jmf{bottom:-40px}.facts{padding-top:80px}
 .f3,.trio,.dia,.recs{grid-template-columns:1fr}.eq{grid-template-columns:1fr}.trio img{aspect-ratio:16/10}}
-@media(max-width:420px){.brand{font-size:16px}.brand small{display:none}.lead{font-size:16px}}
+@media(max-width:420px){.bar{gap:10px}.hq,.lang{padding:8px 10px;font-size:12px}.brand{font-size:15px}.brand small{display:none}.lead{font-size:16px}}
 </style></head><body>
 <header class="top"><div class="wrap bar"><a class="brand" href="https://colombiatelas.co/"><img src="img/logo.png" alt="Colombia Telas SAS" width="44" height="44"><span>Colombia Telas <small>SAS</small></span></a>
-<nav><a href="#telas">Telas</a><a href="#referencias">Referencias</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#reconocimientos">Reconocimientos</a><a href="#donde">Dónde estamos</a></nav><a class="lang" href="https://colombiatelas.co/en/" hreflang="en-GB">🇬🇧 English</a></div></header>
+<nav><a href="#telas">Telas</a><a href="#referencias">Referencias</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#reconocimientos">Reconocimientos</a><a href="#donde">Dónde estamos</a></nav><a class="hq" href="#cotizar">Cotizar</a><a class="lang" href="https://colombiatelas.co/en/" hreflang="en-GB">🇬🇧 English</a></div></header>
 <main>
 <section class="hero"><div class="wrap g2">
 <div><p class="kick">Bogotá · desde 2013</p><h1>Soluciones Textiles Nacionales</h1><p class="lead">Telas de punto y planas, unicolor y estampadas, fabricadas en Colombia. Al por mayor y al detal, con programaciones y envíos a todo el país.</p>
@@ -78,6 +84,14 @@ footer{background:var(--deep);color:#dfe3ff;padding:34px 0}
 <section class="sec alt" id="equipo"><div class="wrap"><h2>Nuestro equipo</h2><p class="sub">Las personas que atienden cada pedido, de la cotización al despacho.</p>
 <div class="g2 eqg"><img class="ph" src="img/equipo.jpg" alt="José Miguel, Yury, Andrés y Diana en la oficina de Colombia Telas" loading="lazy" width="840" height="770"><ul class="eq"><li><span class="ini">JM</span><b>José Miguel Piedrahita Rivera</b><small>Dirección y programaciones especiales</small></li><li><span class="ini">YC</span><b>Yury Campos</b><small>Secretaría y atención</small></li><li><span class="ini">LM</span><b>Luz Mary Galindo</b><small>Contabilidad</small></li><li><span class="ini">VP</span><b>Valentina Piedrahita</b><small>Auditoría</small></li><li><span class="ini">DC</span><b>Diana Castillo</b><small>Ventas en almacén</small></li><li><span class="ini">AO</span><b>Andrés Ortiz</b><small>Bodega, despachos y ventas</small></li></ul></div></div></section>
 <section class="sec" id="reconocimientos"><div class="wrap"><h2>Reconocimientos</h2><div class="recs"><figure class="rc"><img src="img/premio-competitividad.jpg" alt="José Miguel con el premio a la competitividad" loading="lazy"><figcaption><b>Premio a la Competitividad Sectorial</b><span>Círculo de Afiliados de la Cámara de Comercio de Bogotá.</span></figcaption></figure><figure class="rc"><img src="img/reconocimiento-2026.jpg" alt="Reconocimiento de la Cámara de Comercio de Bogotá a Colombia Telas" loading="lazy"><figcaption><b>«Detrás de cada empresa, hay una promesa»</b><span>Evento de Reconocimiento 2026 de la Cámara de Comercio de Bogotá.</span></figcaption></figure><figure class="rc"><img src="img/mi-llave.jpg" alt="Valla de la campaña Lo dice mi Llave con José Miguel" loading="lazy"><figcaption><b>«Lo dice mi Llave»</b><span>José Miguel, imagen de la campaña del Clúster Moda de la Cámara de Comercio de Bogotá.</span></figcaption></figure></div></div></section>
+<section class="sec cot" id="cotizar"><div class="wrap g2">
+<div><h2>Cotice en un minuto</h2><p class="sub">Tres preguntas y le escribimos por WhatsApp con precio, colores y entrega.</p></div>
+<form class="qf" id="qf" data-wa="573134431619" data-msg="Hola, quiero cotizar en Colombia Telas SAS." data-l="Referencia|Uso|Cantidad|Nombre y ciudad">
+<label>Referencia<select name="r"><option>Macarena</option><option>Torino</option><option>Amazonas</option><option>Infinito</option><option>Ipanema</option><option>Paraíso</option><option>Otra o estampado</option></select></label>
+<label>¿Para qué la necesita?<select name="u"><option>Moda</option><option>Deporte</option><option>Ropa infantil</option><option>Otro uso</option></select></label>
+<label>¿Cuántos kilos?<select name="k"><option>Hasta 25 kg</option><option>25 a 100 kg</option><option>100 a 250 kg</option><option>Más de 250 kg (programación especial)</option></select></label>
+<label>Nombre y ciudad (opcional)<input name="n" maxlength="80" placeholder="Ej.: Taller Ana, Bogotá" autocomplete="off"></label>
+<button class="btn y" type="submit">Enviar por WhatsApp</button></form></div></section>
 <section class="sec alt" id="donde"><div class="wrap g2 don">
 <div><h2>Dónde estamos</h2><p class="addr">Carrera 52B # 42-29 Sur, barrio La Alquería, Bogotá</p><p><b>WhatsApp</b> +57 313 443 1619<br><b>Teléfono</b> 601 300 2082</p>
 <div class="cta"><a class="btn y" href="https://wa.me/573134431619?text=Hola%2C%20quiero%20cotizar%20telas%20con%20Colombia%20Telas%20SAS.">Cotizar por WhatsApp</a><a class="btn o" href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrera%2052B%20%23%2042-29%20Sur%2C%20Alquer%C3%ADa%2C%20Bogot%C3%A1%2C%20Colombia">Cómo llegar</a></div></div>
@@ -87,4 +101,6 @@ footer{background:var(--deep);color:#dfe3ff;padding:34px 0}
 <footer><div class="wrap fb"><div><img src="img/logo.png" alt="" width="40" height="40"><p>Colombia Telas SAS · Bogotá, Colombia<br>Hecho en Colombia</p></div>
 <a class="seal" href="https://colombianocompracolombiano.co/"><img src="img/sello-ccc.png" alt="ColombianoCompraColombiano.Co" width="250" height="56"></a></div></footer>
 <a class="waf" href="https://wa.me/573134431619?text=Hola%2C%20quiero%20cotizar%20telas%20con%20Colombia%20Telas%20SAS." aria-label="WhatsApp">WhatsApp</a>
+<script>document.getElementById('qf').addEventListener('submit',function(ev){ev.preventDefault();var f=this,l=f.dataset.l.split('|'),v=[f.r.value,f.u.value,f.k.value,f.n.value.trim()],t=f.dataset.msg;
+for(var i=0;i<4;i++)if(v[i])t+='\n'+l[i]+': '+v[i];window.open('https://wa.me/'+f.dataset.wa+'?text='+encodeURIComponent(t),'_blank','noopener');});</script>
 </body></html>
