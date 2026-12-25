@@ -1,7 +1,7 @@
 {
  "name": "Colombia Telas SAS",
  "short_name": "Colombia Telas",
- "description": "Telas Hecho en Colombia: Asesor de telas, catálogo y cotización por WhatsApp.",
+ "description": "Telas de punto y planas Hecho en Colombia. Asesor de telas que calcula los kilos, catálogo con colores, Mi lista y cotización por WhatsApp. Bogotá, desde 2013.",
  "lang": "es-CO",
  "start_url": "/?o=app",
  "scope": "/",
@@ -38,6 +38,48 @@
   {
    "name": "WhatsApp",
    "url": "https://wa.me/573134431619"
+  }
+ ],
+ "categories": [
+  "shopping",
+  "business"
+ ],
+ "id": "/",
+ "screenshots": [
+  {
+   "src": "/img/shots/m1.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Inicio"
+  },
+  {
+   "src": "/img/shots/m2.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Asesor de telas: sugiere y calcula kilos"
+  },
+  {
+   "src": "/img/shots/m3.jpg",
+   "sizes": "780x1688",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Catálogo y colores"
+  },
+  {
+   "src": "/img/shots/w1.jpg",
+   "sizes": "1280x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "Inicio"
+  },
+  {
+   "src": "/img/shots/w2.jpg",
+   "sizes": "1280x800",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "Asesor de telas"
   }
  ]
 }
