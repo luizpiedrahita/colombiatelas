@@ -5,7 +5,7 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://colombiatelas.co/en/"><meta property="og:site_name" content="Colombia Telas SAS"><meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Colombia Telas SAS — Colombian Textile Solutions in Bogotá"><meta property="og:description" content="Knitted and woven fabrics, plain and printed, made in Colombia. Wholesale and retail in Bogotá, with nationwide shipping.">
 <meta property="og:image" content="https://colombiatelas.co/img/og.jpg"><meta property="og:image:secure_url" content="https://colombiatelas.co/img/og.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Colombia Telas SAS shop front in Bogotá">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../img/icon.png"><meta name="theme-color" content="#06124f">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../img/icon.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/img/app-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Colombia Telas"><meta name="theme-color" content="#06124f">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zxoogzb6pn");</script>
@@ -66,10 +66,12 @@ footer{background:var(--deep);color:#dfe3ff;padding:34px 0}
 .qf label{display:grid;gap:6px;font-weight:700;font-size:14px}
 .qf select,.qf input{font:inherit;font-weight:500;padding:12px;border:1px solid #c9cfea;border-radius:12px;background:#fff;color:var(--ink);width:100%}
 .qf button{border:0;cursor:pointer;font-family:inherit}
-@media(max-width:1120px){.top nav{display:none}.hq{margin-left:auto}}
+@media(max-width:980px){.top nav{display:none}.hq{margin-left:auto}}
 @media(max-width:860px){.g2{grid-template-columns:1fr;gap:28px}.hero{padding-top:46px}.fach{margin-bottom:-40px}.fach .jmf{bottom:-40px}.facts{padding-top:80px}
 .f3,.trio,.dia,.recs{grid-template-columns:1fr}.eq{grid-template-columns:1fr}.trio img{aspect-ratio:16/10}}
 @media(max-width:420px){.bar{gap:10px}.hq,.lang{padding:8px 10px;font-size:12px}.brand{font-size:15px}.brand small{display:none}.lead{font-size:16px}}
+
+.top nav{gap:26px}.top nav a{white-space:nowrap}.lang{padding:7px 11px}
 
 .asr{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;margin-top:26px;align-items:start}
 .stp{margin-bottom:22px}.stp>b{display:block;font-size:15px;margin-bottom:10px}
@@ -94,7 +96,7 @@ tr:target,tr.hl{background:#fff7dc;transition:background 1s}
 .how div{background:#fff;border-radius:18px;padding:20px;border-top:4px solid var(--gold)}
 .how div:before{counter-increment:h;content:counter(h);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--deep);color:var(--gold);font-weight:800;margin-bottom:10px}
 .how b{display:block;font-size:16px}.how span{color:var(--mute);font-size:14px}
-.club{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.club{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
 .club div{background:#fff;border:1px solid #e1e5f5;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px}
 .club b{font-size:17px}.club span{color:var(--mute);font-size:14px;flex:1}.club .btn{align-self:start;padding:11px 18px;font-size:14px;border:0;cursor:pointer;font-family:inherit}
 .vc{display:inline-block;margin-top:14px;font-weight:700;font-size:14px}
@@ -107,6 +109,7 @@ dialog.mld{border:0;border-radius:20px;padding:22px;max-width:420px;width:calc(1
 .mld .row{display:flex;gap:10px;flex-wrap:wrap}.mld .btn{border:0;cursor:pointer;font-family:inherit}
 .mbar{display:none}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;z-index:70;display:none}.toast.on{display:block}
+@media(max-width:1100px){.club{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){.asr,.how,.club{grid-template-columns:1fr}.res{position:static}
 .waf,.mlb{display:none!important}.mbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:62;background:var(--deep);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
 .mbar a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;text-align:center;padding:8px 2px;border-radius:12px}.mbar a:last-child{background:#1f9d55}
@@ -114,7 +117,7 @@ body{padding-bottom:64px}.rep{bottom:76px}}
 @media(prefers-reduced-motion:reduce){.rc2{animation:none}html{scroll-behavior:auto}}
 #referencias tbody th,#referencias thead th:first-child{position:sticky;left:0;background:#fff;z-index:1}#referencias tr.hl th,#referencias tr:target th{background:#fff7dc}</style></head><body>
 <header class="top"><div class="wrap bar"><a class="brand" href="https://colombiatelas.co/en/"><img src="../img/logo.png" alt="Colombia Telas SAS" width="44" height="44"><span>Colombia Telas <small>SAS</small></span></a>
-<nav><a href="#asesor">Advisor</a><a href="#telas">Fabrics</a><a href="#referencias">References</a><a href="#nosotros">About us</a><a href="#equipo">Team</a><a href="#reconocimientos">Recognition</a><a href="#donde">Find us</a><a href="/en/catalogue/">Catalogue</a></nav><a class="hq" href="#cotizar">Get a quote</a><a class="lang" href="https://colombiatelas.co/" hreflang="es">🇨🇴 Español</a></div></header>
+<nav><a href="#asesor">Advisor</a><a href="/en/catalogue/">Catalogue</a><a href="#nosotros">About us</a><a href="#donde">Find us</a><a href="../app/">📲 App</a></nav><a class="hq" href="#cotizar">Get a quote</a><a class="lang" href="https://colombiatelas.co/" hreflang="es">ES</a></div></header>
 <main>
 <section class="hero"><div class="wrap g2">
 <div><p class="kick">Bogotá · since 2013</p><h1>Colombian Textile Solutions</h1><p class="lead">Knitted and woven fabrics, plain and printed, made in Colombia. Wholesale and retail, with made-to-order runs and nationwide shipping.</p>
@@ -136,7 +139,7 @@ body{padding-bottom:64px}.rep{bottom:76px}}
 <section class="sec alt" id="equipo"><div class="wrap"><h2>Our team</h2><p class="sub">The people who handle every order, from quote to dispatch.</p>
 <div class="g2 eqg"><img class="ph" src="../img/equipo.jpg" alt="José Miguel, Yury, Andrés and Diana in the Colombia Telas office" loading="lazy" width="840" height="770"><ul class="eq"><li><span class="ini">JM</span><b>José Miguel Piedrahita Rivera</b><small>Management and made-to-order runs</small></li><li><span class="ini">YC</span><b>Yury Campos</b><small>Office and customer service</small></li><li><span class="ini">LM</span><b>Luz Mary Galindo</b><small>Accounting</small></li><li><span class="ini">VP</span><b>Valentina Piedrahita</b><small>Audit</small></li><li><span class="ini">DC</span><b>Diana Castillo</b><small>Shop sales</small></li><li><span class="ini">AO</span><b>Andrés Ortiz</b><small>Warehouse, dispatch and sales</small></li></ul></div></div></section>
 <section class="sec" id="reconocimientos"><div class="wrap"><h2>Recognition</h2><div class="recs"><figure class="rc"><img src="../img/premio-competitividad.jpg" alt="José Miguel with the competitiveness award" loading="lazy"><figcaption><b>Sector Competitiveness Award</b><span>Members' Circle of the Bogotá Chamber of Commerce.</span></figcaption></figure><figure class="rc"><img src="../img/reconocimiento-2026.jpg" alt="Bogotá Chamber of Commerce recognition for Colombia Telas" loading="lazy"><figcaption><b>«Behind every business, there is a promise»</b><span>2026 Recognition Event of the Bogotá Chamber of Commerce.</span></figcaption></figure><figure class="rc"><img src="../img/mi-llave.jpg" alt="Billboard of the Lo dice mi Llave campaign featuring José Miguel" loading="lazy"><figcaption><b>«Lo dice mi Llave»</b><span>José Miguel as the face of the Fashion Cluster campaign of the Bogotá Chamber of Commerce.</span></figcaption></figure></div></div></section>
-<section class="sec alt" id="clientes"><div class="wrap"><p class="kick" style="color:var(--blue)">Regular customers</p><h2>Your workshop, always one step ahead</h2><div class="club"><div><b>New arrivals first</b><span>Get new colours and prints on WhatsApp before anyone else.</span><a class="btn y" href="https://wa.me/573134431619?text=Hello%2C%20I%20would%20like%20to%20receive%20new%20colours%20and%20prints%20from%20Colombia%20Telas%20SAS%20on%20WhatsApp.">Sign me up</a></div><div><b>Reorder in one tap</b><span>This page remembers your last quote and saved references on this device.</span><button type="button" class="btn y" id="openml">See my list</button></div><div><b>Recommend a colleague</b><span>Know a workshop or brand that makes clothes in Colombia? Share our page with them.</span><button type="button" class="btn y" id="share">Share</button></div></div>
+<section class="sec alt" id="clientes"><div class="wrap"><p class="kick" style="color:var(--blue)">Regular customers</p><h2>Your workshop, always one step ahead</h2><div class="club"><div><b>New arrivals first</b><span>Get new colours and prints on WhatsApp before anyone else.</span><a class="btn y" href="https://wa.me/573134431619?text=Hello%2C%20I%20would%20like%20to%20receive%20new%20colours%20and%20prints%20from%20Colombia%20Telas%20SAS%20on%20WhatsApp.">Sign me up</a></div><div><b>Reorder in one tap</b><span>This page remembers your last quote and saved references on this device.</span><button type="button" class="btn y" id="openml">See my list</button></div><div><b>Recommend a colleague</b><span>Know a workshop or brand that makes clothes in Colombia? Share our page with them.</span><button type="button" class="btn y" id="share">Share</button></div><div><b>📲 Colombia Telas on your phone</b><span>Install the free app: it sits on your home screen with the advisor, the catalogue and WhatsApp one tap away.</span><a class="btn y" id="inst" href="../app/">Install the app</a></div></div>
 <a class="vc" href="../colombia-telas.vcf" download>📇 Save contact</a> &nbsp;·&nbsp; <a class="vc" href="https://g.page/r/Ca5k6q_XG68DEBM/review" target="_blank" rel="noopener">⭐ Review us on Google</a></div></section>
 <section class="sec cot" id="cotizar"><div class="wrap g2">
 <div><h2>Get a quote in a minute</h2><p class="sub">Three questions and we reply on WhatsApp with price, colours and delivery.</p></div>
@@ -201,6 +204,10 @@ $('repx').onclick=function(){$('rep').classList.remove('on');try{sessionStorage.
 var sh=$('share');if(sh)sh.onclick=function(){var u=location.origin+location.pathname+'?o=recomendado';ev('recomendar');if(navigator.share)navigator.share({title:T.share_t,text:T.share_x,url:u}).catch(function(){});else{location.href='https://wa.me/?text='+encodeURIComponent(T.share_x+' '+u)}};
 /* QR a una referencia */
 if(location.hash.indexOf('#ref-')===0){var tr=document.querySelector(location.hash);if(tr){tr.classList.add('hl');setTimeout(function(){tr.classList.remove('hl')},4000)}}
+/* App instalable */
+var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e});
+var ib=$('inst');if(ib)ib.addEventListener('click',function(e){if(dp){e.preventDefault();dp.prompt();dp.userChoice.then(function(c){ev('app_instalar',c.outcome);dp=null})}else ev('app_instructivo')});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(function(){});
 saveL();})();
 </script>
 </body></html>
